@@ -5,7 +5,7 @@
 
 I find the p5.js editor great, it’s just that I have gotten so used to editing text in Vim, that I find it awkward to work in text editors that rely on the use of a mouse or a touchpad. So here’s what I did.
 
-##Browser-Sync
+## Browser-Sync
 
 In order not only to run your p5.js sketches, but also to autoupdate them when saving any changes, you can use [browser-sync](https://browsersync.io/).
 
